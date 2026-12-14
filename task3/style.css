@@ -28,7 +28,6 @@ body {
     text-align: center;
 }
 
-/* Mobile View */
 @media (max-width: 768px) {
     .nav-links {
         flex-direction: column;
