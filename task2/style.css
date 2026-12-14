@@ -1,0 +1,17 @@
+* {
+    box-sizing: border-box;
+}
+
+.game-card {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.game-card:hover {
+    border-color: blue;
+    box-shadow: 2px 2px 5px gray;
+}
